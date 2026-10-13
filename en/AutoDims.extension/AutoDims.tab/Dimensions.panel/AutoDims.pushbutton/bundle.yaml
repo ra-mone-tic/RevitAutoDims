@@ -1,0 +1,19 @@
+title:
+  en_us: |-
+    Auto
+    Dims
+tooltip:
+  en_us: |-
+    Automatic dimension chains for walls, pylons and columns relative to grids on plan views.
+
+    Select grids, walls and columns (before clicking or with a window after), then press Enter.
+    A settings window opens - the defaults suit most plans.
+
+    - Through chains along each side of the selection (element faces and grid lines)
+    - Local chains for hidden elements and wall openings
+    - Grid-to-grid chain with an overall dimension under the grid bubbles
+    - Small numbers are moved onto leaders so nothing overlaps
+
+    The whole result is one undo step. Plan views only.
+author: ra-mone-tic
+context: doc-project
